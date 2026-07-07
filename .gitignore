@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.pid
+
+# Consulting deliverables with client-identifying data / pricing — kept local only
+docs/
+exports/
+audits/
